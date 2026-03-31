@@ -88,3 +88,7 @@ code --install-extension yzane.markdown-pdf
 - `Shell Command: Install 'code' command in PATH`
 
 然后重开终端再执行扩展安装命令。
+
+
+### 预览
+![alt text](./assets/image.png)
