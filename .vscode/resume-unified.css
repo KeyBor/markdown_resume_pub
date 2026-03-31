@@ -1,0 +1,110 @@
+/* Shared style for VS Code Markdown preview and Markdown PDF export */
+:root {
+  --text: #24292f;
+  --muted: #57606a;
+  --border: #d0d7de;
+  --heading-border: #5c6670;
+  --inner-border: #e9edf2;
+  --bg: #ffffff;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "MiSans", "Source Han Sans SC", "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.36;
+  font-weight: 400;
+  text-rendering: auto;
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+}
+
+body {
+  margin: 14px 16px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text);
+  font-weight: 620;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 10px 0;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 14px 0 8px 0;
+  border-bottom: 1.2px solid var(--heading-border);
+  padding-bottom: 4px;
+}
+
+p,
+ul,
+ol,
+table {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+ul,
+ol {
+  padding-left: 20px;
+}
+
+li {
+  margin: 1px 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table tbody tr + tr td {
+  border-top: 0.8px solid var(--inner-border);
+}
+
+td,
+th {
+  vertical-align: top;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 6px 0;
+}
+
+strong {
+  font-weight: 560;
+}
+
+/* Keep print/export close to preview while maximizing horizontal room. */
+@page {
+  size: A4;
+  margin: 5mm 4mm;
+}
+
+@media print {
+  body {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.28;
+    font-family: "Microsoft YaHei", "微软雅黑", "MiSans", "Source Han Sans SC", "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  h1,
+  h2,
+  h3,
+  strong {
+    font-weight: 560;
+  }
+}

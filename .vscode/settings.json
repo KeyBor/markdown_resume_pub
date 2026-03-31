@@ -1,0 +1,11 @@
+{
+    "git.ignoreLimitWarning": true,
+    "markdown.styles": [
+        ".vscode/resume-unified.css"
+    ],
+    "markdown-pdf.styles": [
+        ".vscode/resume-unified.css"
+    ],
+    "markdown-pdf.includeDefaultStyles": true,
+    "markdown-pdf.displayHeaderFooter": false
+}
